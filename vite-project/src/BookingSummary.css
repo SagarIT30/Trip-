@@ -1,0 +1,201 @@
+.summary-page {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f5f7;
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+/* --- STEPPER --- */
+.stepper-container {
+  background: white;
+  padding: 30px 0;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+}
+
+.stepper-container h2 {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.stepper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  z-index: 2;
+}
+
+.circle {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.step.active .circle {
+  background-color: #00458f;
+}
+
+.step span {
+  font-size: 13px;
+  color: #666;
+}
+
+.step.active span {
+  color: #00458f;
+  font-weight: 600;
+}
+
+.line {
+  height: 2px;
+  width: 100px;
+  background-color: #e0e0e0;
+  margin-bottom: 25px; /* Align with circle */
+}
+
+/* --- CONTENT LAYOUT --- */
+.summary-content {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+}
+
+/* Left Card */
+.left-card {
+  flex: 3;
+}
+
+.pkg-name {
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.summary-grid {
+  display: grid;
+  gap: 15px;
+}
+
+.grid-row {
+  display: flex;
+  justify-content: space-between;
+  width: 60%; /* Limit width like screenshot */
+}
+
+.grid-row .label {
+  color: #666;
+  font-size: 14px;
+}
+
+.grid-row .value {
+  color: #333;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* Right Card */
+.right-card {
+  flex: 2;
+  max-width: 400px;
+}
+
+.fare-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.grand-total {
+  font-size: 18px;
+  font-weight: 700;
+  color: #000;
+  margin-top: 15px;
+}
+
+.reward-box {
+  background: #fdfdfd;
+  border: 1px dashed #ccc;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 6px;
+}
+
+.reward-box h4 {
+  margin: 0 0 5px 0;
+  color: #555;
+}
+
+.edge-tag {
+  background: #fff8e1;
+  border: 1px solid #ffe082;
+  padding: 8px;
+  font-size: 12px;
+  margin: 10px 0;
+  display: inline-block;
+  border-radius: 4px;
+}
+
+.bold {
+  font-weight: 900;
+  color: #00458f;
+}
+
+.small-text {
+  font-size: 11px;
+  color: #888;
+}
+
+.continue-btn {
+  width: 100%;
+  background-color: #00458f;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.continue-btn:hover {
+  background-color: #003366;
+}

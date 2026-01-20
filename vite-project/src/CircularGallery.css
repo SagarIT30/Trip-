@@ -1,0 +1,29 @@
+/* --- Circular Gallery Container --- */
+.circular-gallery {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  cursor: grab;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  /* Critical for mobile: prevents page scrolling while dragging the gallery */
+  touch-action: none; 
+}
+
+.circular-gallery:active {
+  cursor: grabbing;
+}
+
+.circular-gallery canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  outline: none;
+  
+  /* Ensures the canvas doesn't capture blue selection highlights */
+  user-select: none;
+  -webkit-user-select: none;
+}

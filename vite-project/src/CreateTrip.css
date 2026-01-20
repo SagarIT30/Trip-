@@ -1,0 +1,117 @@
+/* src/CreateTrip.css */
+
+/* Main Container - Gray Background */
+.create-trip-container {
+  min-height: 100vh;
+  background-color: #f9fafb; /* Gray-50 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* White Card */
+.trip-card {
+  background-color: white;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); /* Strong shadow */
+  border-radius: 16px;
+  width: 100%;
+  max-width: 500px; /* Limit width */
+  padding: 32px;
+}
+
+/* Header Text */
+.header-section {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.header-section h2 {
+  font-size: 30px;
+  font-weight: 800;
+  color: #111827; /* Dark Gray */
+  margin-bottom: 8px;
+}
+
+.header-section p {
+  color: #6b7280; /* Gray-500 */
+  font-size: 16px;
+}
+
+/* Form Layout */
+.trip-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px; /* Space between inputs */
+}
+
+/* Labels */
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+/* Inputs and Selects */
+.input-field {
+  width: 100%;
+  border: 1px solid #d1d5db; /* Gray-300 */
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s;
+  background-color: white;
+}
+
+.input-field:focus {
+  border-color: #3b82f6; /* Blue-500 */
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+/* Travelers Radio Buttons Container */
+.travelers-grid {
+  display: flex;
+  gap: 16px;
+}
+
+/* The Radio Option Box */
+.radio-option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid #e5e7eb;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.2s;
+}
+
+.radio-option:hover {
+  background-color: #eff6ff; /* Blue-50 */
+}
+
+/* Submit Button */
+.btn-generate {
+  width: 100%;
+  background-color: #000;
+  color: white;
+  padding: 16px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-generate:hover {
+  background-color: #1f2937; /* Darker Gray */
+  transform: scale(1.02);
+}

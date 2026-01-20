@@ -1,0 +1,138 @@
+/* =========================================
+   PACKAGES SECTION (Grid Layout)
+   ========================================= */
+
+.packages-container {
+  position: relative;
+  z-index: 10;
+  background-color: #f9f9f9; /* Thoda light grey background taaki white cards pop karein */
+  padding: 60px 80px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.package-section {
+  margin-bottom: 60px;
+}
+
+/* Header Styling */
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-header h2 {
+  color: #222;
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 15px;
+  text-transform: capitalize;
+}
+
+.section-header p {
+  color: #666;
+  font-size: 16px;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Grid Layout */
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Thoda chouda card */
+  gap: 30px;
+}
+
+/* --- Card Structure --- */
+.package-card-wrapper {
+  background: white;
+  border-radius: 16px; /* Smooth rounded corners */
+  overflow: hidden;    /* Image bahar na nikle */
+  transition: all 0.3s ease;
+  border: 1px solid #eef0f2;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.03); /* Soft shadow */
+  cursor: pointer;
+}
+
+.package-card-wrapper:hover {
+  transform: translateY(-5px); /* Upar uthega */
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* --- Image Styling (Important Fix) --- */
+.card-image-container {
+  width: 100%;
+  height: 220px; /* Fixed Height taaki sab barabar dikhe */
+  overflow: hidden;
+  position: relative;
+}
+
+.card-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Photo stretch nahi hogi */
+  transition: transform 0.5s ease;
+}
+
+/* Hover Effect on Image */
+.package-card-wrapper:hover .card-image-container img {
+  transform: scale(1.05); /* Slight Zoom */
+}
+
+/* --- Card Text Details --- */
+.card-details {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.card-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #2d3748;
+  line-height: 1.4;
+  margin: 0;
+  flex: 1; /* Title jagah lega */
+}
+
+/* Price Styling */
+.price-block {
+  text-align: right;
+  min-width: 80px; /* Price wrap nahi hoga */
+}
+
+.price-tag {
+  display: block;
+  font-size: 20px;
+  font-weight: 800;
+  color: #00458f; /* Deep Blue */
+}
+
+.price-label {
+  display: block;
+  font-size: 12px;
+  color: #718096;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+  .packages-container {
+    padding: 40px 20px;
+  }
+  
+  .section-header h2 {
+    font-size: 26px;
+  }
+  
+  .packages-grid {
+    grid-template-columns: 1fr; /* Mobile pe ek ke neeche ek */
+  }
+  
+  .card-image-container {
+    height: 200px;
+  }
+}

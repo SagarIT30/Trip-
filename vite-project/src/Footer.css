@@ -1,0 +1,186 @@
+/* --- DARK THEME FOOTER --- */
+.trip-footer {
+  background-color: #000000; /* Deep Black Background */
+  color: #b0b0b0; /* Soft Gray Text */
+  padding: 60px 40px 40px;
+  font-family: 'Poppins', sans-serif;
+  border-top: 1px solid #333; /* Dark Border */
+  margin-top: auto;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- Columns Section --- */
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 180px;
+}
+
+.footer-column h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #ffffff; /* White Headings */
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.app-heading {
+  margin-top: 25px;
+}
+
+.footer-column a, 
+.footer-column p {
+  display: block;
+  font-size: 14px;
+  color: #999;
+  text-decoration: none;
+  margin-bottom: 12px;
+  transition: color 0.3s ease;
+  line-height: 1.5;
+}
+
+.footer-column a:hover {
+  color: #ffffff; /* Turns White on Hover */
+  text-decoration: underline;
+}
+
+.inline-link {
+  display: inline !important;
+  color: #fff !important;
+  font-weight: bold;
+}
+
+/* --- Divider --- */
+.footer-divider {
+  border: 0;
+  height: 1px;
+  background: #333;
+  margin-bottom: 30px;
+}
+
+/* --- Bottom Section --- */
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+/* Left Side (Legal) */
+.footer-left {
+  flex: 2;
+  min-width: 300px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.brand-logo {
+  font-size: 28px;
+  margin-right: 12px;
+}
+
+.copyright-text {
+  font-size: 14px;
+  color: #fff;
+}
+
+.legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.legal-links a {
+  font-size: 13px;
+  color: #b0b0b0;
+  text-decoration: underline;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.legal-links a:hover {
+  color: #fff;
+}
+
+.footer-disclaimer {
+  font-size: 11px;
+  color: #666;
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+/* Right Side (Selectors) */
+.footer-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end; /* Aligns to right */
+  min-width: 250px;
+}
+
+.footer-selectors {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.footer-dropdown {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #1a1a1a; /* Dark Dropdown */
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.footer-dropdown:hover {
+  background: #333;
+  border-color: #666;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 20px;
+}
+
+.social-icon {
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #222;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background: #fff;
+  color: #000;
+  transform: translateY(-3px);
+}

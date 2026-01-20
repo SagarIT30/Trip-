@@ -1,0 +1,435 @@
+/* =========================================
+   1. PAGE LAYOUT & CONTAINER
+   ========================================= */
+.booking-page-container {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f7f6;
+  min-height: 100vh;
+  padding: 20px;
+  color: #333;
+}
+
+/* --- Tabs --- */
+.booking-tabs {
+  background-color: #dbeeff;
+  padding: 0 10%;
+  display: flex;
+  gap: 5px;
+  border-bottom: 2px solid #00458f;
+  margin-bottom: 30px;
+}
+
+.tab {
+  background: none;
+  border: none;
+  padding: 15px 30px;
+  font-size: 16px;
+  color: #555;
+  cursor: pointer;
+  position: relative;
+}
+
+.tab.active {
+  background-color: white;
+  color: #00458f;
+  font-weight: 600;
+  border-top: 3px solid #00458f;
+  border-bottom: none;
+}
+
+/* --- Main Content Area --- */
+.booking-content {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: flex-start;
+}
+
+/* --- Mobile Responsive --- */
+@media (max-width: 900px) {
+  .booking-content {
+    flex-direction: column;
+  }
+  .booking-sidebar {
+    width: 100%;
+    max-width: 100%;
+  }
+  .contact-inputs {
+    flex-direction: column;
+  }
+}
+
+/* =========================================
+   2. LEFT SIDE: FORM SECTION
+   ========================================= */
+.booking-form-section {
+  background: white;
+  padding: 30px;
+  flex: 2;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.booking-form-section h3 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.form-row {
+  margin-bottom: 25px;
+}
+
+.form-row label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.form-select, .form-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+}
+
+/* Contact Inputs Row */
+.contact-inputs {
+  display: flex;
+  gap: 15px;
+}
+
+/* Room Row */
+.room-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed #eee;
+}
+
+.add-room-btn {
+  background: none;
+  border: none;
+  color: #00458f;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* =========================================
+   3. COUNTERS (Adults/Children)
+   ========================================= */
+.travellers-grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.counter-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 100px;
+  border: 1px solid #eee;
+  padding: 10px;
+  border-radius: 6px;
+  background: #f9f9f9;
+}
+
+.counter-box span {
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.counter-controls {
+  display: flex;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+  background: white;
+}
+
+.counter-controls button {
+  background: #f8f9fa;
+  border: none;
+  padding: 5px 12px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #00458f;
+}
+
+.count {
+  padding: 5px 12px;
+  background: white;
+  border-left: 1px solid #ddd;
+  border-right: 1px solid #ddd;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+small {
+  font-size: 10px;
+  color: #888;
+  margin-top: 4px;
+}
+
+/* =========================================
+   4. CALCULATED SECTION & BUTTONS
+   ========================================= */
+.calculate-btn {
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.calculate-btn:hover {
+  background-color: #f57c00;
+}
+
+/* Blue Total Banner */
+.total-price-banner {
+  background-color: #e3f2fd;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #bbdefb;
+  text-align: center;
+  margin-top: 25px;
+  animation: fadeIn 0.4s ease-out;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.banner-content {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+.total-label { font-size: 14px; color: #555; margin: 0; }
+.total-amount { font-size: 28px; font-weight: 700; color: #00458f; margin: 2px 0; }
+.gst-note { font-size: 11px; color: #666; }
+
+.view-breakup {
+  background: white;
+  border: 1px solid #00458f;
+  color: #00458f;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+/* Payment Selection */
+.payment-selection {
+  margin-top: 20px;
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.payment-box {
+  border: 1px solid #fbc02d;
+  background-color: #fffde7;
+  padding: 15px;
+  border-radius: 6px;
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.payment-amount {
+  font-size: 20px;
+  color: #00458f;
+  font-weight: 700;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* =========================================
+   5. RIGHT SIDE: SIDEBAR
+   ========================================= */
+.booking-sidebar {
+  flex: 1;
+  max-width: 350px;
+}
+
+.price-card {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  border-top: 4px solid #333;
+}
+
+.price-header {
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+.strike-price {
+  display: block;
+  text-decoration: line-through;
+  color: #999;
+  font-size: 14px;
+}
+
+.final-price {
+  display: block;
+  font-size: 28px;
+  color: #00458f;
+  font-weight: 700;
+}
+
+.per-adult {
+  font-size: 12px;
+  color: #777;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #555;
+  text-align: left;
+}
+
+.book-online-btn {
+  background: linear-gradient(90deg, #00458f, #003366);
+  color: white;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.book-online-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 69, 143, 0.3);
+}
+
+.sidebar-assist {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.toll-free {
+  color: #555;
+  line-height: 1.5;
+}
+
+/* =========================================
+   6. TOOLTIPS (THE FIX)
+   ========================================= */
+
+.bottom-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  font-size: 13px;
+  position: relative; /* Essential for context */
+}
+
+/* The Link */
+.tooltip {
+  position: relative;
+  text-decoration: none;
+  color: #00458f;
+  font-weight: 600;
+  cursor: pointer;
+  border-bottom: 1px dashed #00458f;
+}
+
+/* The Black Box (Message) */
+.tooltip::after {
+  content: attr(data-tooltip); /* Get text from HTML */
+  
+  /* Positioning */
+  position: absolute;
+  bottom: 120%; /* Above the link */
+  left: 50%;
+  transform: translateX(-50%) translateY(10px); /* Initial state for animation */
+  
+  /* Style */
+  background-color: #2d3748;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: center;
+  
+  /* Size */
+  width: 200px;
+  white-space: normal; /* Allow text wrapping */
+  
+  /* Visibility */
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  pointer-events: none;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* The Triangle Arrow */
+.tooltip::before {
+  content: "";
+  position: absolute;
+  bottom: 110%;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  border-width: 6px;
+  border-style: solid;
+  border-color: #2d3748 transparent transparent transparent;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+/* Hover Effects */
+.tooltip:hover::after {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0); /* Slide up */
+}
+
+.tooltip:hover::before {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0); /* Slide up */
+}

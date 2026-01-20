@@ -1,0 +1,37 @@
+/* Flight Route Styling */
+.flight-row .inclusion-info {
+  width: 100%;
+}
+
+.flight-route {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f1f5f9;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 8px;
+  border: 1px dashed #cbd5e0;
+}
+
+.route-point {
+  display: flex;
+  flex-direction: column;
+}
+
+.route-point strong {
+  font-size: 14px;
+  color: #2d3748;
+}
+
+.route-point span {
+  font-size: 12px;
+  color: #00458f;
+  font-weight: 600;
+}
+
+.route-arrow {
+  font-size: 11px;
+  color: #718096;
+  font-weight: 600;
+}
